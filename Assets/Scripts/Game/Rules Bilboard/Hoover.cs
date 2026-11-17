@@ -13,6 +13,7 @@ public class HoverEfek : MonoBehaviour
     [Tooltip("Tarik objek 'bg' (latar paspor/tiket) ke salah satu kolom ini!")]
     public SpriteRenderer targetSprite;
     public Image targetUIImage;
+    
 
     [Header("Pengaturan Skala (Naik Turun)")]
     public float perbesaranSkala = 1.05f;
