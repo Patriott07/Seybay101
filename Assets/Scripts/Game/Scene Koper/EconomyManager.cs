@@ -57,7 +57,6 @@ public class EconomyManager : MonoBehaviour
         trust = maxTrustHarian;
         punish = 0;
         HUDManager.Instance.UpdateStat(trust);
-        SaveManager.Instance?.SaveGame();
         Debug.Log("[DEBUG] Data Uang & Trust berhasil di-reset ke nilai awal!");
     }
 
@@ -73,7 +72,6 @@ public class EconomyManager : MonoBehaviour
     {
         trust = maxTrustHarian;
         punish = 0;
-        SaveManager.Instance?.SaveGame();
         HUDManager.Instance.UpdateStat(trust);
         Debug.Log("Hari Baru Dimulai! Trust direset ke 100, penalty direset.");
     }
@@ -90,7 +88,6 @@ public class EconomyManager : MonoBehaviour
     {
         punish += count;
         AudioManager.Instance.PlaySfxCoin();
-        SaveManager.Instance?.SaveGame();
         HUDManager.Instance.UpdateStat(trust);
         Debug.Log($"Punishment money : {count}");
         Debug.Log($"Current money : {money - punish}");
@@ -108,7 +105,6 @@ public class EconomyManager : MonoBehaviour
     {
         trust -= jumlahPenalty;
         HUDManager.Instance.UpdateStat(trust);
-        SaveManager.Instance?.SaveGame();
         LoseCondition.Instance?.CheckLoseCondition(trust);
     }
 
@@ -116,7 +112,6 @@ public class EconomyManager : MonoBehaviour
     {
         trust = maxTrustHarian;
         HUDManager.Instance.UpdateStat(trust);
-        SaveManager.Instance?.SaveGame();
         Debug.Log("Trust direset ke 100.");
     }
 

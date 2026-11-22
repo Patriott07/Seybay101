@@ -139,8 +139,9 @@ public class ShopManager : MonoBehaviour
                 }
             }
 
-            // 4. Majukan Hari (AdvanceDay otomatis memanggil SaveGame di kodemu)
+            // 4. Majukan Hari, lalu simpan di akhir belanja
             SaveManager.Instance.AdvanceDay();
+            SaveManager.Instance.SaveGame();
 
             // 5. Pindah Scene
             SceneManager.LoadScene(sceneSelanjutnya);
@@ -160,7 +161,10 @@ public class ShopManager : MonoBehaviour
     public void OnClickLater()
     {
         if (SaveManager.Instance != null)
+        {
             SaveManager.Instance.AdvanceDay();
+            SaveManager.Instance.SaveGame();
+        }
         SceneManager.LoadScene(sceneSelanjutnya);
     }
 }

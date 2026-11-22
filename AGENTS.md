@@ -46,14 +46,15 @@ Jika ada konflik, jangan diam-diam memilih. Catat di `Docs/PROJECT_STATUS.md` da
 
 ## Aturan kerja agent
 
-1. Jangan mengubah scene Unity atau prefab secara langsung kecuali user memintanya secara eksplisit.
-2. Jangan menambah fitur di luar scope tiket/request. Satu fitur harus punya catatan Markdown singkat bila perubahan cukup besar.
-3. Gunakan nama file dan API berbahasa Inggris; pertahankan nama legacy Indonesia bila mengubah file yang sudah ada kecuali ada alasan migrasi.
-4. Ikuti pola yang sudah dipakai: manual reference untuk komponen, subscribe/unsubscribe event di `OnEnable`/`OnDisable`, singleton hanya untuk manager.
-5. Jangan mengubah data ScriptableObject asset bersama-sama dengan perubahan kode tanpa menyatakan dampaknya.
-6. Jangan menganggap komentar sebagai perilaku yang sudah berjalan. Verifikasi call site dan assignment Inspector.
-7. Jangan menghapus atau mereset save, scene, asset, atau perubahan user tanpa izin.
-8. Sebelum selesai, jalankan pemeriksaan yang relevan: compile Unity, test scene terkait, dan smoke test flow yang berubah.
+1. Boleh membaca file `.unity` dan `.prefab`. Dilarang mengubah scene/prefab secara langsung, kecuali file scene tersebut ditandai `_agent` pada namanya (contoh: `Assets/Scenes/Abdi Serius/Day 1 Atmosphere_agent.unity`) dan user memintanya secara eksplisit. Prefab tetap tidak diedit agent.
+2. Hindari membuat objek saat runtime (`Instantiate`, `new GameObject`, `AddComponent`) sebisa mungkin. Siapkan objek dan referensinya di Editor/supaya bisa di-adjust di Inspector. Jika runtime spawn benar-benar diperlukan, jelaskan alasannya dan minta persetujuan sebelum mengubah kode tersebut.
+3. Jangan menambah fitur di luar scope tiket/request. Satu fitur harus punya catatan Markdown singkat bila perubahan cukup besar.
+4. Gunakan nama file dan API berbahasa Inggris; pertahankan nama legacy Indonesia bila mengubah file yang sudah ada kecuali ada alasan migrasi.
+5. Ikuti pola yang sudah dipakai: manual reference untuk komponen, subscribe/unsubscribe event di `OnEnable`/`OnDisable`, singleton hanya untuk manager.
+6. Jangan mengubah data ScriptableObject asset bersama-sama dengan perubahan kode tanpa menyatakan dampaknya.
+7. Jangan menganggap komentar sebagai perilaku yang sudah berjalan. Verifikasi call site dan assignment Inspector.
+8. Jangan menghapus atau mereset save, scene, asset, atau perubahan user tanpa izin.
+9. Sebelum selesai, jalankan pemeriksaan yang relevan: compile Unity, test scene terkait, dan smoke test flow yang berubah.
 
 ## Task protocol
 

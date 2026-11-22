@@ -167,7 +167,7 @@ public class SaveManager : MonoBehaviour
 
     #region TICKET MANAGEMENT
 
-    // Records ticket purchase for a specific character and triggers save
+    // Records ticket purchase for a specific character; save happens at shop exit
     // Called when player buys a ticket (e.g., from Shop UI)
     public void PurchaseTicket(string characterName)
     {
@@ -180,7 +180,6 @@ public class SaveManager : MonoBehaviour
             case "Kraisa":  currentSave.purhaceTicketForKraisa = true; break;
         }
         currentSave.purchasedTickets++; // Increment total ticket count
-        SaveGame(); // Save immediately after purchase
     }
 
     // Checks if player has purchased ticket for a specific character
@@ -202,13 +201,12 @@ public class SaveManager : MonoBehaviour
 
     #region DAY MANAGEMENT
 
-    // Advances to next day: increments day counter, calls EconomyManager.MulaiHariBaru(), saves
+    // Advances to next day: increments day counter and calls EconomyManager.MulaiHariBaru()
     public void AdvanceDay()
     {
         currentSave.currentDay++;
         if (EconomyManager.Instance != null)
             EconomyManager.Instance.MulaiHariBaru();
-        SaveGame();
     }
 
     public int GetCurrentDay() => currentSave.currentDay;

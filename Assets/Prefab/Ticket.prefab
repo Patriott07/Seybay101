@@ -10,7 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 496758211749865041}
   - component: {fileID: 4271789410460849832}
-  m_Layer: 0
+  - component: {fileID: 8296838365003414814}
+  m_Layer: 9
   m_Name: view
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -55,7 +56,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -74,10 +75,10 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -383504279
-  m_SortingLayer: 1
+  m_SortingLayer: 4
   m_SortingOrder: 9
   m_Sprite: {fileID: -6467537029916428044, guid: c50104f6863102544af856c1fa0797c9, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.972549}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -87,6 +88,30 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &8296838365003414814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2857054592354413937}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 435bcb08abed2ac41a21ab294af0f642, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  outlineShader: {fileID: -6465566751694194690, guid: 87c28c8864e6cbe941fa8e8de40decb6, type: 3}
+  outlineColor: {r: 0.2, g: 1.5, b: 1.2, a: 1}
+  thickness: 2
+  alphaThreshold: 0.5
+  edgeSoftness: 0.5
+  diagonalSamples: 1
+  innerOutline: 0
+  outlineOnly: 0
+  pulse: 1
+  pulseSpeed: 3
+  previousMaterial: {fileID: 0}
+  materialSwapped: 1
 --- !u!1 &3076299019389566576
 GameObject:
   m_ObjectHideFlags: 0
@@ -504,7 +529,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -383504279
-  m_SortingLayer: 1
+  m_SortingLayer: 4
   m_SortingOrder: 2
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 0.066037714, g: 0.066037714, b: 0.066037714, a: 0}
@@ -1407,10 +1432,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce90078e4ae70f24a9e7ccebab02a114, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  titikInspeksi: {fileID: 0}
-  skalaZoom: 6
-  kecepatanAnimasi: 5
-  bg: {fileID: 1677144657323407965}
+  panel: {fileID: 0}
+  indexBagian: 0
+  clickThreshold: 0.3
+  logDebug: 1
 --- !u!114 &6495655116266754877
 MonoBehaviour:
   m_ObjectHideFlags: 0

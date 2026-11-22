@@ -17,4 +17,5 @@ public class GameEvent : MonoBehaviour
     public static Action OnBillBoardInteract;
     public static Action OnPassportModeCall;
     public static Action StartTranstionDayToRecap;
+    public static Action OnPaperPropagandaGiven;
 }

@@ -106,7 +106,6 @@ public class GameManager : MonoBehaviour
     {
         AudioManager.Instance.PlaySfxSceneTransition();
         // currentDay++;
-        SaveManager.Instance?.SaveGame();
         SceneManager.LoadScene("AfterShift");
     }
 }
