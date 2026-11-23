@@ -24,7 +24,8 @@ public class PhoneBubble : MonoBehaviour
         isiTeks.alignment = TextAlignmentOptions.TopLeft;
 
         // Lebar bubble mengikuti panjang teks, dibatasi maxLebar
-        Vector2 pref = isiTeks.GetPreferredValues(teks, Mathf.Infinity, Mathf.Infinity);
-        layoutBubble.preferredWidth = Mathf.Min(pref.x + paddingHorizontal * 2f, maxLebar);
+        float fontSize = isiTeks != null && isiTeks.fontSize > 0f ? isiTeks.fontSize : 24f;
+        float estimated = (teks != null ? teks.Length : 0) * fontSize * 0.55f;
+        layoutBubble.preferredWidth = Mathf.Min(estimated + paddingHorizontal * 2f, maxLebar);
     }
 }

@@ -14,6 +14,9 @@ public class TypingText : MonoBehaviour
     public float wobbleAmount = 3f;
     public float wobbleSpeed = 8f;
 
+    [Header("Typing SFX")]
+    public AudioClip typingSfx;
+
     [Header("Skip Config")]
     public float skipHoldTime = 3f;
     public KeyCode skipKey = KeyCode.Space;
@@ -52,6 +55,7 @@ public class TypingText : MonoBehaviour
     public event System.Action OnLineComplete;
     public event System.Action OnAllComplete;
     public event System.Action<AudioClip> OnAudioPlay;
+    public event System.Action<AudioClip> OnTypingSfx;
     public event System.Action<Texture, AudioClip> OnLineStoryData;
 
     [Header("UnityEvent")]
@@ -202,12 +206,17 @@ public class TypingText : MonoBehaviour
 
             OnLineStoryData?.Invoke(lineTexture, lineImmersive);
 
+            if (typingSfx != null && OnTypingSfx != null)
+                OnTypingSfx.Invoke(typingSfx);
+
             if (lineClip != null)
             {
                 OnAudioPlay?.Invoke(lineClip);
                 onAudioPlayUnity?.Invoke(lineClip);
             }
 
+            float totalDuration = Mathf.Max(0.01f, currentSpeed);
+            float perCharacter = totalDuration / Mathf.Max(1, currentLineText.Length);
             float elapsed = 0f;
 
             for (int j = 0; j <= currentLineText.Length; j++)
@@ -238,8 +247,7 @@ public class TypingText : MonoBehaviour
                         textComponent.text = displayedText;
                     }
 
-                    float actualDelay = Mathf.Max(0.001f, currentSpeed);
-                    yield return new WaitForSeconds(actualDelay);
+                    yield return new WaitForSecondsRealtime(perCharacter);
                 }
             }
 

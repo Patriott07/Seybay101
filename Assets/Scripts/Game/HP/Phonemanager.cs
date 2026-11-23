@@ -235,6 +235,7 @@ public class PhoneManager : MonoBehaviour
     [Header("Audio (opsional)")]
     public AudioClip sfxPesanMasuk;
     public AudioClip sfxKirim;
+    public AudioClip sfxKetik;
 
     private PhoneContactSO kontakAktif;
     private Coroutine ketikCoroutine;
@@ -1592,6 +1593,10 @@ public class PhoneManager : MonoBehaviour
 
         // Teks diketik otomatis
         string isi = line.teks ?? "";
+
+        if (sfxKetik != null && audioSource != null)
+            audioSource.PlayOneShot(sfxKetik);
+
         foreach (char c in isi)
         {
             teksInput.text += c;

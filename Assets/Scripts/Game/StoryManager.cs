@@ -120,6 +120,9 @@ public class StoryManager : MonoBehaviour
             typingText.OnAudioPlay -= OnAudioPlayHandler;
             typingText.OnAudioPlay += OnAudioPlayHandler;
 
+            typingText.OnTypingSfx -= OnTypingSfxHandler;
+            typingText.OnTypingSfx += OnTypingSfxHandler;
+
             typingText.OnLineComplete -= OnLineCompleteHandler;
             typingText.OnLineComplete += OnLineCompleteHandler;
 
@@ -151,6 +154,12 @@ public class StoryManager : MonoBehaviour
             audioSource.clip = clip;
             audioSource.Play();
         }
+    }
+
+    private void OnTypingSfxHandler(AudioClip clip)
+    {
+        if (audioSource != null && clip != null)
+            audioSource.PlayOneShot(clip);
     }
 
     private void OnLineStoryDataHandler(Texture texture, AudioClip immersiveClip)
@@ -193,6 +202,7 @@ public class StoryManager : MonoBehaviour
     private void OnPreDayAllComplete()
     {
         typingText.OnAudioPlay -= OnAudioPlayHandler;
+        typingText.OnTypingSfx -= OnTypingSfxHandler;
         typingText.OnLineComplete -= OnLineCompleteHandler;
         typingText.OnAllComplete -= OnPreDayAllComplete;
         typingText.OnLineStoryData -= OnLineStoryDataHandler;

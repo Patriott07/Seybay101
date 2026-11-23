@@ -15,20 +15,32 @@ MonoBehaviour:
   Day: 1
   storyText:
   - contentText: Hari ini sepertinya akan melelahkan dr hari biasanya
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
+    textureStoryboard: {fileID: 0}
+    immersiveAudio: {fileID: 0}
   - contentText: ......
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
+    textureStoryboard: {fileID: 0}
+    immersiveAudio: {fileID: 0}
   - contentText: Padat dan Berisik.
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
+    textureStoryboard: {fileID: 0}
+    immersiveAudio: {fileID: 0}
   - contentText: Peraturan Baru pasti sudah diterbitkan oleh Azura Corp.
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.05
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
+    textureStoryboard: {fileID: 0}
+    immersiveAudio: {fileID: 0}
   - contentText: Aku Akan mengecek dokumen di papan Billboard
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.07
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
+    textureStoryboard: {fileID: 0}
+    immersiveAudio: {fileID: 0}
   - contentText: ......
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
+    textureStoryboard: {fileID: 0}
+    immersiveAudio: {fileID: 0}

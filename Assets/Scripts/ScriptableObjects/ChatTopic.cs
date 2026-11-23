@@ -2,6 +2,13 @@ using System.Collections.Generic;
 using UnityEngine;
 
 [System.Serializable]
+public class ChatChoice
+{
+    [TextArea(2, 4)]
+    public string text;
+}
+
+[System.Serializable]
 public class ChatConversation
 {
     [Tooltip("Daftar pesan dalam satu sesi obrolan (NPC & Aldo)")]

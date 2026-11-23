@@ -15,20 +15,20 @@ MonoBehaviour:
   Day: 1
   storyText:
   - contentText: Insiden yang membuat pekerjaanku makin sulit. 
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
   - contentText: ......
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
   - contentText: Periksa dokumen
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
   - contentText: Buka Koper, sita semua senjata dan obat ilegal.
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
   - contentText: Huh, Bersiaplahh.. Aldo
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2
   - contentText: ......
-    audioSource: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
-    textSpeed: 0.03
+    audioSource: {fileID: 0}
+    textSpeed: 0.2

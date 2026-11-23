@@ -13,148 +13,233 @@ MonoBehaviour:
   m_Name: ChatTopicDay1
   m_EditorClassIdentifier: 
   topicName: 
-  chanceToSpeak: 0.5
+  chanceToSpeak: 1
   messages:
   - chatLines:
     - textChat: Hii, Selamat Pagi
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Ini Benar Penerbangan Azura Corp?
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
-    - textChat: 'You : Benar, Biar saya periksa dulu'
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      choices: []
+    - textChat: Iyya
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Benar, ini penerbangan Azura.
+      - text: Sebentar, saya cek dulu.
+      - text: Maaf, belum bisa saya pastikan.
   - chatLines:
     - textChat: Pak, anak saya dari tadi nangis terus di belakang.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Bisa tolong cepat?
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Sabar, tunggu ya.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Saya prioritaskan sebentar.
+      - text: Mohon tunggu antreannya.
     - textChat: Dokumennya saya periksa dulu biar nggak salah.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Baik, silakan.
+      - text: Sudah saya periksa kok.
   - chatLines:
     - textChat: Pak, beneran bumi mau kiamat?
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Kayak yang dibilang siaran semalam.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Entahlah.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Saya juga tidak yakin.
+      - text: Ikuti pengumuman resminya.
     - textChat: Saya juga cuma pengikut berita di TV.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Sama, saya cuma baca berita.
+      - text: Informasinya memang simpang siur.
     - textChat: Ngeri kalau dipikir-pikir.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Kalau berita itu bohong, sial sekali kita.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
   - chatLines:
     - textChat: Gila ya.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Harga tiket roket naik lagi pagi ini.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Mau dibawa ke mana uang sebanyak itu?
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
   - chatLines:
     - textChat: Passport saya basah karena kmrin kehujanan.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Semoga Masih bisa dibaca.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Taruh saja di meja.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Baik, taruh di sini.
+      - text: Hati-hati, paspornya basah.
   - chatLines:
     - textChat: Antreannya lama sekali.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Kaki saya sudah pegal.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Sabar sebentar lagi, Bu.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Iya Bu, sebentar lagi.
+      - text: Mohon maaf atas antreannya.
     - textChat: Giliran Ibu tinggal sebentar lagi.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Siap, dipanggil sebentar lagi.
+      - text: Tolong siapkan dokumennya.
   - chatLines:
     - textChat: Dompet saya tadi hampir dicopet di gerbang depan.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Syukur dokumen pentingnya aman.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Syukurlah.
+      - text: Itu untung sekali.
     - textChat: Hati-hati di luar sana.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Iya, saya juga khawatir.
+      - text: Kondisi di luar memang tidak aman.
     - textChat: Situasinya makin tidak kondusif.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Iya, makin hari makin parah.
+      - text: Kita tidak tahu sampai kapan.
   - chatLines:
     - textChat: Di luar banyak orang protes karena harga tiket naik.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Bapak tidak takut kena imbasnya?
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Saya hanya pekerja loket kecil.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Saya mengerti, Pak.
+      - text: Saya juga cuma menjalankan tugas.
     - textChat: Protes pun tidak mengubah keputusan korporat.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Iya, keputusan ada di atas.
+      - text: Tidak ada yang bisa kita ubah di sini.
   - chatLines:
     - textChat: Selamat pagi menjelang siang, Pak.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Semoga harinya menyenangkan walau cuaca di luar panas.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Pagi juga.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Selamat pagi.
+      - text: Pagi, Pak.
     - textChat: Silakan taruh dokumennya di sini.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Baik, taruh di sini.
+      - text: Sudah saya terima.
   - chatLines:
     - textChat: Halo, Pak petugas.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Masih semangat melayani antrean panjang?
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Harus tetap semangat.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Iya, tetap semangat.
+      - text: Mau bagaimana lagi, harus terus jalan.
     - textChat: Mau bagaimana lagi.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Iya, tidak ada pilihan lain.
+      - text: Kita jalani saja.
   - chatLines:
     - textChat: Pagi, Pak.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Duh, antrean di loket ini lumayan cepat ya.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 0
+      choices: []
     - textChat: Selamat pagi.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Pagi juga.
+      - text: Selamat pagi, Pak.
     - textChat: Kami usahakan seteliti mungkin tapi tetap cepat.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Terima kasih atas kerjasamanya.
+      - text: Mohon maaf jika ada keterlambatan.
     - textChat: Silakan tunjukkan paspornya.
-      clip: {fileID: 8300000, guid: b90f18b2a3c26014587a8193551341a5, type: 3}
+      clip: {fileID: 0}
       isMC: 1
+      choices:
+      - text: Ini paspor saya.
+      - text: Sebentar, saya cari dulu.
