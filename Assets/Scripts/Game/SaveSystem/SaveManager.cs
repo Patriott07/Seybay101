@@ -117,6 +117,22 @@ public class SaveManager : MonoBehaviour
             currentSave.penalty = EconomyManager.Instance.punish;
             currentSave.trust = EconomyManager.Instance.trust;
         }
+
+        if (currentSave.inventory == null)
+            currentSave.inventory = new System.Collections.Generic.List<SavedInventoryItem>();
+
+        currentSave.inventory.Clear();
+        foreach (HomeItem item in HomeInventory.SavedItems)
+        {
+            currentSave.inventory.Add(new SavedInventoryItem
+            {
+                id = item.id,
+                displayName = item.displayName,
+                amount = item.amount,
+                effect = (int)item.effect,
+                value = item.value
+            });
+        }
     }
 
     // Creates a fresh default save state
@@ -207,6 +223,23 @@ public class SaveManager : MonoBehaviour
         currentSave.currentDay++;
         if (EconomyManager.Instance != null)
             EconomyManager.Instance.MulaiHariBaru();
+    }
+
+    public bool SpendMoney(int amount)
+    {
+        if (currentSave == null || amount < 0)
+            return false;
+
+        int sisa = currentSave.playerCash - amount;
+        if (sisa < 0)
+            return false;
+
+        currentSave.playerCash = sisa;
+
+        if (EconomyManager.Instance != null)
+            EconomyManager.Instance.money = sisa;
+
+        return true;
     }
 
     public int GetCurrentDay() => currentSave.currentDay;

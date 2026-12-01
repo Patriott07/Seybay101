@@ -1154,6 +1154,7 @@ MonoBehaviour:
   lineDelay: 0.3
   wobbleAmount: 3
   wobbleSpeed: 8
+  typingSfx: {fileID: 0}
   skipHoldTime: 2
   skipKey: 32
   textComponent: {fileID: 1604657535}
@@ -1416,7 +1417,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   currentStory: {fileID: 11400000, guid: 9eab832115146c74c8575f10fb9e3c65, type: 2}
   isLoadSceneInEnd: 0
-  mainDeskSceneName: Day 1 Atmosphere
+  mainDeskSceneName: Day 1 Atmosphere_agent
   AutoPlayText: 1
   isCanSkip: 1
   typingText: {fileID: 1604657537}

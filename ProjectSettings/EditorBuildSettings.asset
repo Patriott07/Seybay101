@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Khabib Serius/Home.unity
+    guid: f837d3f93141832419827af628703e9c
+  - enabled: 1
     path: Assets/Scenes/Game/Home.unity
     guid: ff003349e93bc9344b9d7772d473acbe
   - enabled: 1
@@ -62,12 +65,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Game/AlphaRecapDay2.unity
     guid: bb46d54d758769141a25ee4422b4b612
-  - enabled: 0
-    path: Assets/Scenes/Khabib Serius/Home.unity
-    guid: f837d3f93141832419827af628703e9c
   - enabled: 1
     path: Assets/Scenes/Abdi Serius/Day 1 Atmosphere.unity
     guid: 7e1b737e339616849a3c49c0b6f9940e
+  - enabled: 1
+    path: Assets/Scenes/Abdi Serius/Day 1 Atmosphere_agent.unity
+    guid: a601d8c7902a2ff4b879f35930d330f7
+  - enabled: 1
+    path: Assets/Scenes/Abdi Serius/Home_agent.unity
+    guid: 6a1bb74bc021b8040a0a62a671f5983a
+  - enabled: 1
+    path: Assets/Scenes/Abdi Serius/Shop_agent.unity
+    guid: 08030fd4400661c4b9e43bbfe3285067
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
