@@ -95,6 +95,27 @@ public class ShopCartController : MonoBehaviour
         Refresh();
     }
 
+    public bool TryAddOne(int itemIndex)
+    {
+        int before = GetCartQuantity(itemIndex);
+        Add(itemIndex, 1);
+        return GetCartQuantity(itemIndex) > before;
+    }
+
+    public bool TryRemoveOne(int itemIndex)
+    {
+        CartEntry entry = _entries.Find(e => e.itemIndex == itemIndex);
+        if (entry == null)
+            return false;
+
+        entry.quantity--;
+        if (entry.quantity <= 0)
+            _entries.Remove(entry);
+
+        Refresh();
+        return true;
+    }
+
     private int GetCartQuantity(int itemIndex)
     {
         CartEntry entry = _entries.Find(e => e.itemIndex == itemIndex);

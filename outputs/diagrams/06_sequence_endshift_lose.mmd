@@ -1,0 +1,13 @@
+sequenceDiagram
+    participant T as Timer
+    participant GM as GameManager
+    participant SM as SaveManager
+    participant R as RecapDayUI
+    participant EM as EconomyManager
+    participant LC as LoseCondition
+    T->>GM: EndTimer() -> isCanSpawnNpc = false
+    GM->>SM: SaveGame() -> game_save.json
+    GM->>R: LoadScene(sceneNameRecapDay)
+    R->>SM: LoadSave() & GetSaveData()
+    EM->>LC: CheckLoseCondition(trust)
+    LC->>LC: PhoneManager.PicuTrustHabis()

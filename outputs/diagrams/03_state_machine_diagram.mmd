@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> MainMenu
+    MainMenu --> PreDay_CUTSCENE : OnClickNewGame / OnClickContinue
+    PreDay_CUTSCENE --> MainDesk_PLAY : OnPreDayAllComplete
+    MainDesk_PLAY --> RecapDay_Home : Timer End & !isNpcInFront
+    RecapDay_Home --> PreDay_CUTSCENE : DayAdvanceController.NextDay()
+    MainDesk_PLAY --> LoseState : trust <= 0 (LoseCondition)

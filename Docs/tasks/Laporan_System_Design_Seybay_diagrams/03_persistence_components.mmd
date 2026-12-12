@@ -1,0 +1,6 @@
+flowchart LR
+  Save[SaveManager] --> State[GameSaveState]
+  State --> Economy[EconomyManager]
+  Save --> Recap[RecapDayUI]
+  Shop[ShopManager] --> Save
+  Shop --> Economy

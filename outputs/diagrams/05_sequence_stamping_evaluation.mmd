@@ -1,0 +1,18 @@
+sequenceDiagram
+    participant SI as StampItem
+    participant SHC as StampHybridController
+    participant LM as LuggageManager
+    participant EM as EconomyManager
+    participant PM as PhoneManager
+    participant NEM as NpcEntranceManager
+    SI->>SHC: LepasStempel(item)
+    SHC->>LM: JumlahBarangTerlarangBelumDisita()
+    LM-->>SHC: illegalItemsInKoper
+    alt Keputusan Benar
+        SHC->>EM: TambahUang() & TambahTrust(5)
+    else Keputusan Salah
+        SHC->>EM: KurangiUang() & KurangiTrust(trustHilang)
+        SHC->>PM: TambahViolation(type, detail, trustHilang)
+    end
+    SHC->>NEM: UsirNpc(isApprove)
+    NEM->>LM: ClearItem()

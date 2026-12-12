@@ -1,0 +1,12 @@
+sequenceDiagram
+  actor Player
+  participant Menu as UIMainMenu/MenuManager
+  participant Story as StoryManager/TypingText
+  participant Game as GameManager
+  participant NPC as NpcEntranceManager
+  participant Docs as PassportScript/TicketScript
+  Player->>Menu: Play
+  Menu->>Story: Load scene
+  Story->>Game: story complete
+  Game->>NPC: spawn event
+  NPC->>Docs: Generate events

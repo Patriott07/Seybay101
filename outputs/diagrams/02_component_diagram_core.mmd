@@ -1,0 +1,24 @@
+flowchart LR
+    subgraph Doc["Document Inspection"]
+        PassportScript
+        TicketScript
+        StampHybridController
+    end
+    subgraph Viol["Violation Engine"]
+        DayRuleSet
+        RuleViolation
+    end
+    subgraph Lug["Luggage System"]
+        LuggageManager
+        LuggageItem
+    end
+    subgraph Eco["Economy & Lose"]
+        EconomyManager
+        HUDManager
+        LoseCondition
+    end
+    StampHybridController --> DayRuleSet
+    StampHybridController --> LuggageManager
+    StampHybridController --> EconomyManager
+    EconomyManager --> HUDManager
+    EconomyManager --> LoseCondition

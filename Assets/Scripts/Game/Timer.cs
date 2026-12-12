@@ -23,13 +23,23 @@ public class Timer : MonoBehaviour
     [Tooltip("Jam akhir tampilan")]
     public float displayEndHour = 22f;
 
+    [Tooltip("Jam tampilan saat warna timer berubah menjadi merah")]
+    public float redDisplayHour = 20f;
+
+    [Tooltip("Warna timer ketika jam tampilan sudah mencapai redDisplayHour")]
+    public Color redDisplayColor = Color.red;
+
     [Tooltip("Durasi waktu real-time dalam menit (default 10 menit)")]
     public float realTimeDurationMinutes = 10f;
 
     private float realTimeSeconds;
+    private Color defaultTimerColor;
 
     void Awake()
     {
+        if (timerText != null)
+            defaultTimerColor = timerText.color;
+
         if (Singleton == null)
         {
             Singleton = this;
@@ -75,20 +85,35 @@ public class Timer : MonoBehaviour
         }
 
         if (timerText != null && isRunning)
+        {
             timerText.text = FormatDisplayTime();
+            UpdateTimerColor();
+        }
     }
 
     string FormatDisplayTime()
     {
-        float totalDisplayHours = displayEndHour - displayStartHour;
-        float progress = Mathf.Clamp01(elapsedTime / realTimeSeconds);
-        float currentHour = displayStartHour + (totalDisplayHours * progress);
+        float currentHour = GetCurrentDisplayHour();
 
         int hours = Mathf.FloorToInt(currentHour);
         float minutesFloat = (currentHour - hours) * 60f;
         int minutes = Mathf.FloorToInt(minutesFloat);
 
         return string.Format("{0:00}.{1:00}", hours, minutes);
+    }
+
+    float GetCurrentDisplayHour()
+    {
+        float totalDisplayHours = displayEndHour - displayStartHour;
+        float progress = Mathf.Clamp01(elapsedTime / realTimeSeconds);
+        return displayStartHour + (totalDisplayHours * progress);
+    }
+
+    void UpdateTimerColor()
+    {
+        timerText.color = GetCurrentDisplayHour() >= redDisplayHour
+            ? redDisplayColor
+            : defaultTimerColor;
     }
 
     public void StartTimer(float realTimeMinutes = 10f)

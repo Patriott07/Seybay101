@@ -1,0 +1,9 @@
+diagram source generated from code references: 01_system_architecture.png
+diagram source generated from code references: 02_inspection_components.png
+diagram source generated from code references: 03_persistence_components.png
+diagram source generated from code references: 04_game_state_machine.png
+diagram source generated from code references: 05_sequence_start.png
+diagram source generated from code references: 06_sequence_inspection.png
+diagram source generated from code references: 07_sequence_day_end.png
+
+Report source: Docs/tasks/generate_report.ps1

@@ -1,0 +1,8 @@
+flowchart TB
+  NPC[NpcEntranceManager] --> Passport[PassportScript]
+  Passport --> Ticket[TicketScript]
+  Passport --> Mode[ModeGameSwitch]
+  Mode --> Luggage[LuggageManager]
+  Ticket --> Stamp[StampHybridController]
+  Luggage --> Stamp
+  Stamp --> Economy[EconomyManager]

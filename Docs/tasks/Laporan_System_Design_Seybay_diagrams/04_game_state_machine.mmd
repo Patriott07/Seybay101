@@ -1,0 +1,9 @@
+stateDiagram-v2
+  [*] --> Home
+  Home --> Story: load scene
+  Story --> Shift: story complete
+  Shift --> Recap: Timer.EndTimer
+  Shift --> Lose: trust <= 0
+  Recap --> Shop: continue
+  Shop --> Story: AdvanceDay
+  Lose --> Shift: restart

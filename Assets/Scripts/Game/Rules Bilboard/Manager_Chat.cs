@@ -38,10 +38,10 @@ public class Manager_Chat : MonoBehaviour
     [Header("Opsi Balasan Player")]
     public List<ChatHoldOption> choiceButtons = new List<ChatHoldOption>();
 
-    [Tooltip("Balasan singkat NPC setelah player menyelesaikan hold pada sebuah opsi.")]
+    [Tooltip("Legacy: tidak lagi dipakai. Respons NPC diambil dari baris dialog berikutnya pada ChatTopic.")]
     public string choiceFeedbackText = "...";
 
-    [Tooltip("Berapa lama balasan NPC ditampilkan sebelum dialog ditutup.")]
+    [Tooltip("Legacy: tidak lagi dipakai.")]
     public float choiceFeedbackDelay = 0.8f;
 
     [Tooltip("Jeda sebelum UI chat disembunyikan setelah baris terakhir selesai.")]
@@ -178,8 +178,9 @@ public class Manager_Chat : MonoBehaviour
                 _selectedChoice = null;
                 yield return ShowChoices(chat.choices);
 
-                if (_selectedChoice != null)
-                    yield return ShowChoiceFeedback();
+                // Pilihan pemain sudah dicatat oleh ShowChoices().
+                // Baris berikutnya pada ChatTopic adalah respons NPC asli dan
+                // akan diproses oleh loop ini pada iterasi berikutnya.
             }
             else
             {
@@ -237,47 +238,6 @@ public class Manager_Chat : MonoBehaviour
             bubbleText.text += text[i];
             yield return new WaitForSecondsRealtime(perCharacter);
         }
-    }
-
-    IEnumerator ShowChoiceFeedback()
-    {
-        foreach (ChatHoldOption option in choiceButtons)
-        {
-            if (option != null)
-                option.SetInteractable(false);
-        }
-
-        HideChoices();
-
-        string feedback = string.IsNullOrEmpty(choiceFeedbackText) ? "..." : choiceFeedbackText;
-        var line = new ContentChat
-        {
-            textChat = feedback,
-            isMC = false
-        };
-
-        historyChat.Add(line);
-        if (PhoneManager.Instance != null)
-            PhoneManager.Instance.SegarkanHistoryJikaTerbuka();
-
-        ShowBubble(false);
-        PlayTypingSfx();
-
-        _skipTyping = false;
-        _typingRoutine = StartCoroutine(TypeText(feedback));
-        yield return new WaitForSecondsRealtime(Mathf.Max(typingDuration, 0.01f));
-
-        _skipTyping = true;
-        if (_typingRoutine != null)
-        {
-            StopCoroutine(_typingRoutine);
-            _typingRoutine = null;
-        }
-
-        if (bubbleText != null)
-            bubbleText.text = feedback;
-
-        yield return new WaitForSecondsRealtime(Mathf.Max(0f, choiceFeedbackDelay));
     }
 
     IEnumerator WaitForNextInput()

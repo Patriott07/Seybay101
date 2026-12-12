@@ -1,0 +1,13 @@
+flowchart TB
+    Story["Narrative & Story (StoryManager, TypingText)"] --> Core["Core Game & Day Flow (GameManager, Timer, LoseCondition)"]
+    Core --> EventBus["GameEvent (Static Actions) & Schema.data"]
+    EventBus -.-> NPC["NPC & Appearance (NpcEntranceManager, ProceduralFace)"]
+    Core --> Inspection["Document & Stamp (PassportScript, TicketScript, StampHybridController)"]
+    NPC --> Inspection
+    Inspection --> Rules["Violation & Rule Engine (DayRuleSet, RuleViolation)"]
+    Inspection --> Luggage["Luggage Inspection (LuggageManager, LuggageItem)"]
+    Inspection --> Economy["Economy & Trust (EconomyManager, HUDManager)"]
+    Inspection --> Phone["Phone, Rulebook & Chat (PhoneManager, BookPanelController, Manager_Chat)"]
+    Economy --> Phone
+    Core --> Save["Save & Persistence (SaveManager, GameSaveState)"]
+    Save --> HomeShop["Home, Family & Shop (HomeInventory, FamilyMemberView, ShopCartController)"]

@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant NEM as NpcEntranceManager
+    participant GE as GameEvent
+    participant PS as PassportScript
+    participant TS as TicketScript
+    participant GM as GameManager
+    participant MC as Manager_Chat
+    NEM->>GE: GenerateNewPassportData.Invoke()
+    GE->>PS: GenerateData()
+    NEM->>GE: GenerateNewBoardingPass.Invoke(passport)
+    GE->>TS: GenerateData(passport)
+    NEM->>GM: DoViolationGenerateSetup() (x2)
+    GM->>PS: rule.Apply(passport, ticket)
+    NEM->>GM: isNpcInFront = true
+    NEM->>MC: MulaiChatBaru()

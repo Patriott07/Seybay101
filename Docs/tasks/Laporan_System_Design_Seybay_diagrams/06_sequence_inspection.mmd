@@ -1,0 +1,11 @@
+sequenceDiagram
+  actor Player
+  participant Mode as ModeGameSwitch
+  participant Luggage as LuggageManager
+  participant Stamp as StampHybridController
+  participant Economy as EconomyManager
+  Player->>Mode: toggle mode
+  Mode->>Luggage: OnKoperIsEnable
+  Player->>Luggage: drag/evaluate
+  Luggage->>Stamp: evaluation result
+  Stamp->>Economy: reward/penalty

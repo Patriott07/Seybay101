@@ -31,4 +31,13 @@ public class PhoneSwipeArea : MonoBehaviour, IBeginDragHandler, IDragHandler, IE
 
         OnSwipe?.Invoke(delta.x > 0 ? 1 : -1);
     }
+
+    public void SwipeLeft()
+    {
+        OnSwipe?.Invoke(1);
+    }
+    public void SwipeRight()
+    {
+        OnSwipe?.Invoke(-1);
+    }
 }

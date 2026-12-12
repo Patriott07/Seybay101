@@ -1,0 +1,11 @@
+sequenceDiagram
+  participant Timer
+  participant Game as GameManager
+  participant Save as SaveManager
+  participant Recap as RecapDayUI
+  participant Shop as ShopManager
+  Timer->>Game: EndTimer
+  Game->>Save: SaveGame
+  Game->>Recap: load recap
+  Recap->>Shop: display/continue
+  Shop->>Save: AdvanceDay/Save

@@ -1,0 +1,8 @@
+flowchart TB
+  Scene[Unity Scene / Inspector references] --> Managers[GameManager, Timer, SaveManager, EconomyManager]
+  Managers --> Events[GameEvent static Action event bus]
+  Events --> Controllers[NpcEntranceManager, PassportScript, TicketScript, StampHybridController]
+  Controllers --> Luggage[LuggageManager, LuggageItem]
+  Controllers --> Schema[PassportSchema, BoardingPassSchema, NPCPassengerRuntimeData]
+  Data[StorySchema, DayRuleData, PhoneContactSO] --> Controllers
+  Managers --> Schema
