@@ -9,7 +9,6 @@ Shader "Seybay/Outline White"
     SubShader
     {
         Tags { "RenderPipeline" = "UniversalPipeline" "RenderType" = "Opaque" "Queue" = "Geometry" }
-
         Pass
         {
             Name "Outline"

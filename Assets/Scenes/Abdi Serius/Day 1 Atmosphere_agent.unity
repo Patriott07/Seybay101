@@ -17541,16 +17541,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1115489964}
-  m_LocalRotation: {x: -0, y: -0, z: -0.046089243, w: 0.99893737}
+  m_LocalRotation: {x: -0, y: -0, z: -0.08208482, w: 0.99662536}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1307747023}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -5.283}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -9.417}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 848, y: 415}
+  m_AnchoredPosition: {x: 848, y: 406.3}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1115489966
@@ -30804,7 +30804,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1894466389}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e815959a03fab9645b9d158ca3dd715a, type: 3}
   m_Name: 
